@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+.vscode/
+
+# Generated files
+generated_project/
+
+# Mac files
+.DS_Store
+.python-version
