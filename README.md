@@ -58,14 +58,17 @@ The platform enables users to describe an application in plain English and recei
 ```mermaid
 flowchart TD
     A[User Prompt] --> B[Planner Agent]
-    B --> C[Developer Agent]
-    C --> D[Debugger Agent]
-    D --> E[Final Project Generation]
-    E --> F[ZIP Packaging]
+    B --> C[Architecture Agent]
+    C --> D[Coder Agent]
+    D --> E[Generated Project Files]
 ```
 
 ---
+## Multi-Agent Architecture
 
+- **Planner Agent** – Analyzes user requirements and creates a structured development plan.
+- **Architecture Agent** – Designs the project structure, file organization, and implementation workflow.
+- **Coder Agent** – Generates and writes source code files.
 ## Example Prompts
 
 ### Calculator Application
