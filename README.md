@@ -2,57 +2,71 @@
 
 An AI-powered application builder that converts natural language prompts into working software projects using multi-agent workflows powered by LangGraph and Large Language Models (LLMs).
 
+---
+
 ## Overview
 
-The system simulates a collaborative software development team where specialized AI agents work together to:
+The Agentic AI App Builder is a multi-agent application generation system powered by LangGraph and Large Language Models (LLMs). The platform enables users to describe an application in natural language and automatically generates a structured software project.
+
+The system uses a collaborative agent workflow to:
 
 - Analyze user requirements
-- Create development plans
-- Generate source code
-- Debug and refine outputs
-- Package projects automatically
+- Create a structured development plan
+- Design project architecture and file organization
+- Generate source code automatically
+- Produce ready-to-use project files
 
-The platform enables users to describe an application in plain English and receive structured project files with minimal manual effort.
+The platform reduces manual development effort by transforming user ideas into working software projects through an automated multi-agent pipeline.
 
 ---
 
 ## Features
 
 ### Multi-Agent Architecture
-- Planner Agent
-- Developer Agent
-- Debugger Agent
+
+- **Planner Agent** – Analyzes user requirements and creates a structured development plan.
+- **Architecture Agent** – Designs the project structure, file organization, and implementation workflow.
+- **Coder Agent** – Generates and writes source code files.
 
 ### Automated Code Generation
+
 - Generates multi-file project structures
 - Produces organized source code outputs
+- Supports iterative file creation and modification
 
-### Interactive User Interface
-- Real-time workflow execution
-- File navigation support
-- User-friendly project generation experience
+### LangGraph-Based Workflow
+
+- Agent orchestration using LangGraph
+- State-based execution flow
+- Tool-enabled coding operations
 
 ### Project Packaging
-- Automatic ZIP generation
-- Easy download and deployment
+
+- Organizes generated files into a complete project structure
+- Produces ready-to-use application files
 
 ---
 
 ## Tech Stack
 
 ### Languages
+
 - Python
 
 ### Frameworks & Libraries
+
 - LangGraph
 - LangChain
-- LLM APIs
+- Groq LLM
+- python-dotenv
 
 ### Development Tools
+
 - Git
 - GitHub
 
 ---
+
 ## Project Workflow
 
 ```mermaid
@@ -64,11 +78,7 @@ flowchart TD
 ```
 
 ---
-## Multi-Agent Architecture
 
-- **Planner Agent** – Analyzes user requirements and creates a structured development plan.
-- **Architecture Agent** – Designs the project structure, file organization, and implementation workflow.
-- **Coder Agent** – Generates and writes source code files.
 ## Example Prompts
 
 ### Calculator Application
@@ -82,6 +92,9 @@ Create a simple calculator web application with addition, subtraction, multiplic
 ```text
 Create a task manager application where users can add, edit, delete, mark tasks as complete, and filter tasks based on status.
 ```
+
+---
+
 ## Example Generated Applications
 
 ### Task Manager Application
