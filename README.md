@@ -53,20 +53,16 @@ The platform enables users to describe an application in plain English and recei
 - GitHub
 
 ---
-
 ## Project Workflow
 
-User Prompt
-↓
-Planner Agent
-↓
-Developer Agent
-↓
-Debugger Agent
-↓
-Final Project Generation
-↓
-ZIP Packaging
+```mermaid
+flowchart TD
+    A[User Prompt] --> B[Planner Agent]
+    B --> C[Developer Agent]
+    C --> D[Debugger Agent]
+    D --> E[Final Project Generation]
+    E --> F[ZIP Packaging]
+```
 
 ---
 
